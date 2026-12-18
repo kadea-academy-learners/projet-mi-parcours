@@ -1,0 +1,9 @@
+# Application web, base et collecte (modules 1 à 7)
+Flask>=3.0
+python-dotenv>=1.0
+Flask-WTF>=1.2
+requests>=2.31
+beautifulsoup4>=4.12
+pandas>=2.1
+jupyter>=1.0
+pytest>=8

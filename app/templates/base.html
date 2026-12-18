@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}Mon projet{% endblock %} · NOM DU PROJET</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="{{ url_for('principal.accueil') }}">NOM DU PROJET</a>
+    <nav aria-label="Navigation principale">
+      {# À FAIRE : liens vers tes pages, et Connexion / Déconnexion selon la session #}
+      <a href="{{ url_for('principal.accueil') }}">Accueil</a>
+    </nav>
+  </header>
+
+  <main class="contenu">
+    {# Retour après chaque action : messages envoyés avec flash() #}
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for categorie, message in messages %}
+        <p class="message message-{{ categorie }}" role="status">{{ message }}</p>
+      {% endfor %}
+    {% endwith %}
+
+    {% block contenu %}{% endblock %}
+  </main>
+
+  <footer class="pied">
+    {# À FAIRE : mentions obligatoires de ton sujet (sources, licences, avertissements) #}
+    <p>Données : voir la fiche de données du projet.</p>
+  </footer>
+</body>
+</html>

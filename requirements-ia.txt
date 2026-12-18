@@ -1,0 +1,7 @@
+# Banc d'essai de modèles (module 8), installé à part car volumineux :
+#   pip install -r requirements-ia.txt
+-r requirements.txt
+transformers>=4.40
+torch>=2.2
+sentencepiece>=0.2
+psutil>=5.9

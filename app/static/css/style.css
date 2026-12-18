@@ -1,0 +1,27 @@
+/* Feuille de style de départ : légère, lisible à 375 px. À personnaliser. */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1e293b;
+  background: #f8fafc;
+}
+
+.entete, .pied { padding: 1rem; background: #fff; border-bottom: 1px solid #e2e8f0; }
+.pied { border-top: 1px solid #e2e8f0; border-bottom: 0; font-size: .9rem; }
+.entete { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+.entete nav { display: flex; gap: 1rem; }
+.logo { font-weight: 700; text-decoration: none; color: inherit; }
+
+.contenu { max-width: 960px; margin: 0 auto; padding: 1rem; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.message { padding: .75rem 1rem; border-radius: .25rem; background: #e0f2fe; }
+.message-erreur { background: #fee2e2; }
+.message-succes { background: #dcfce7; }

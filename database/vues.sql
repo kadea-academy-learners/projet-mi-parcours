@@ -1,0 +1,5 @@
+-- Vues de ta fiche sujet (au moins deux, avec jointures et agrégations).
+-- Exemple de forme :
+--   DROP VIEW IF EXISTS v_exemple;
+--   CREATE VIEW v_exemple AS
+--   SELECT ... FROM ... JOIN ... GROUP BY ...;
